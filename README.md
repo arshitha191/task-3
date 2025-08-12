@@ -7,7 +7,7 @@ Saves headlines to a file with numbering.
 
 Custom User-Agent to avoid bot detection issues.
 
-📋 Requirements
+ Requirements
 Make sure you have Python installed (version 3.7+ recommended).
 Install dependencies with:
 
@@ -15,7 +15,7 @@ bash
 Copy
 Edit
 pip install requests beautifulsoup4
-🚀 Usage
+ Usage
 Save the script as bbc_headlines_scraper.py.
 
 Run it:
@@ -26,7 +26,7 @@ Edit
 python bbc_headlines_scraper.py
 After running, check the generated headlines.txt file for the scraped headlines.
 
-📂 Output
+ Output
 Example headlines.txt content:
 
 markdown
